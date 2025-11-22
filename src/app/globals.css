@@ -1,0 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  @apply bg-slate-50 text-slate-900 font-body antialiased;
+}
+
+.gradient-bg {
+  background: radial-gradient(circle at 20% 20%, rgba(230, 57, 70, 0.08), transparent 25%),
+    radial-gradient(circle at 80% 0%, rgba(28, 58, 107, 0.15), transparent 30%),
+    linear-gradient(120deg, #f8fafc 0%, #eef2ff 50%, #f8fafc 100%);
+}
+
+.card {
+  @apply bg-white/80 backdrop-blur rounded-2xl shadow-elevated border border-white/60;
+}
+
+.badge {
+  @apply inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-semibold uppercase tracking-wide;
+}

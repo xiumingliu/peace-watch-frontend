@@ -1,0 +1,12 @@
+node_modules
+.next
+out
+dist
+.env.local
+.env*
+yarn.lock
+package-lock.json
+npm-debug.log*
+.DS_Store
+.idea
+.vscode
